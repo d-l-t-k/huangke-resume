@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="黄科的个人简历网站，展示数据科学、数学建模、竞赛项目、校园经历与联系方式。">
+  <meta name="keywords" content="黄科,大连海洋大学,数据科学与大数据技术,个人简历,数学建模,数据分析">
+  <meta name="author" content="黄科">
+  <title>黄科｜数据科学个人作品集</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2338bdf8'/%3E%3Cstop offset='1' stop-color='%232dd4bf'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%2307111f'/%3E%3Cpath d='M18 44V20l14 15 14-15v24' fill='none' stroke='url(%23g)' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" aria-label="返回首页">
+        <span class="brand-mark">HK</span>
+        <span class="brand-text">Huang Ke<span>.</span></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#home" class="nav-link active">首页</a>
+        <a href="#about" class="nav-link">关于</a>
+        <a href="#skills" class="nav-link">技能</a>
+        <a href="#projects" class="nav-link">项目</a>
+        <a href="#awards" class="nav-link">获奖</a>
+        <a href="#experience" class="nav-link">经历</a>
+        <a href="#contact" class="nav-link">联系</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="切换深浅色主题" title="切换主题">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <button class="icon-btn print-btn" id="printBtn" type="button" aria-label="打印或保存为 PDF" title="打印简历">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6"></path><path d="M6 18H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="7" rx="1"></rect></svg>
+        </button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home">首页</a>
+      <a href="#about">关于我</a>
+      <a href="#skills">专业技能</a>
+      <a href="#projects">项目经历</a>
+      <a href="#awards">竞赛获奖</a>
+      <a href="#experience">实践经历</a>
+      <a href="#contact">联系方式</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== 首屏 ===== -->
+    <section class="hero section" id="home">
+      <canvas id="particleCanvas" aria-hidden="true"></canvas>
+      <div class="hero-glow glow-one" aria-hidden="true"></div>
+      <div class="hero-glow glow-two" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            大连海洋大学 · 信息工程学院 · 2025级本科
+          </div>
+
+          <h1 class="hero-title">你好，我是 <span class="gradient-text">黄科</span></h1>
+          <div class="typed-line">
+            <span id="typedText">数据科学与大数据技术专业学生</span><span class="typed-caret" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-desc">
+            关注数据分析、数学建模、智能算法与数据可视化，参与统计建模、数学建模、
+            大数据应用分析和创新创业类竞赛，希望把课堂知识转化为可展示、可验证的项目成果。
+          </p>
+
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#projects">
+              查看项目成果
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+            </a>
+            <button class="btn btn-ghost" id="heroPrintBtn" type="button">打印我的简历</button>
+          </div>
+
+          <div class="hero-contact">
+            <a href="mailto:huangke2025@example.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+              huangke2025@example.com
+            </a>
+            <span class="contact-divider"></span>
+            <span>辽宁 · 大连</span>
+          </div>
+
+          <dl class="hero-stats">
+            <div class="stat-item">
+              <dt><span class="counter" data-target="5">0</span>项</dt>
+              <dd>校级及以上获奖</dd>
+            </div>
+            <div class="stat-item">
+              <dt><span class="counter" data-target="2">0</span>项</dt>
+              <dd>省级竞赛二等奖</dd>
+            </div>
+            <div class="stat-item">
+              <dt><span class="counter" data-target="3">0</span>个</dt>
+              <dd>建模与数据类项目</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal delay-2">
+          <div class="avatar-orbit orbit-one" aria-hidden="true"></div>
+          <div class="avatar-orbit orbit-two" aria-hidden="true"></div>
+          <div class="avatar-frame">
+            <img src="assets/images/avatar.jpg" alt="黄科正装证件照" width="520" height="680">
+            <div class="avatar-shine" aria-hidden="true"></div>
+          </div>
+
+          <div class="floating-card card-award float-a">
+            <div class="float-icon gold">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"></path><path d="M7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3"></path></svg>
+            </div>
+            <div>
+              <strong>省级二等奖</strong>
+              <span>大数据应用与分析大赛</span>
+            </div>
+          </div>
+
+          <div class="floating-card card-data float-b">
+            <div class="mini-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <div>
+              <strong>数据建模</strong>
+              <span>预测 · 分析 · 可视化</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tech-marquee" aria-label="技术关键词">
+        <div class="marquee-track">
+          <span>Python</span><i>◆</i><span>SQL</span><i>◆</i><span>数据清洗</span><i>◆</i>
+          <span>数学建模</span><i>◆</i><span>统计分析</span><i>◆</i><span>数据可视化</span><i>◆</i>
+          <span>HTML5</span><i>◆</i><span>CSS3</span><i>◆</i><span>JavaScript</span><i>◆</i>
+          <span>Python</span><i>◆</i><span>SQL</span><i>◆</i><span>数据清洗</span><i>◆</i>
+          <span>数学建模</span><i>◆</i><span>统计分析</span><i>◆</i><span>数据可视化</span><i>◆</i>
+          <span>HTML5</span><i>◆</i><span>CSS3</span><i>◆</i><span>JavaScript</span><i>◆</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 关于我 ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">ABOUT ME</span>
+          <h2 class="section-title">关于我</h2>
+          <p class="section-desc">以数据为工具，以项目为载体，持续积累可复现的分析与开发经验。</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card info-card reveal">
+            <h3>基本信息</h3>
+            <ul class="info-list">
+              <li><span>姓名</span><strong>黄科</strong></li>
+              <li><span>年龄</span><strong>19岁</strong></li>
+              <li><span>院校</span><strong>大连海洋大学</strong></li>
+              <li><span>学院</span><strong>信息工程学院</strong></li>
+              <li><span>专业</span><strong>数据科学与大数据技术</strong></li>
+              <li><span>年级</span><strong>2025级本科</strong></li>
+              <li><span>职务</span><strong>院级科研部副部长</strong></li>
+              <li><span>所在地</span><strong>辽宁 · 大连</strong></li>
+            </ul>
+          </article>
+
+          <article class="glass-card intro-card reveal delay-1">
+            <h3>个人简介</h3>
+            <p>
+              我是大连海洋大学信息工程学院数据科学与大数据技术专业2025级本科生，
+              现任院级科研部副部长。在校期间参与数学建模、统计建模、大数据应用分析和创新创业等竞赛，
+              熟悉从资料检索、数据整理、模型构建到论文撰写、答辩展示的基本流程。
+            </p>
+            <p>
+              我希望在大学阶段夯实程序设计、统计分析和数据库基础，积极参与数据分析、
+              数据可视化和人工智能应用项目，培养解决实际问题的能力。课余时间也会通过项目复盘、
+              技术文档整理和网页制作，把竞赛经历沉淀为可以展示的个人作品。
+            </p>
+            <div class="tag-row">
+              <span class="tag">学习能力强</span>
+              <span class="tag">团队协作</span>
+              <span class="tag">论文排版</span>
+              <span class="tag">答辩展示</span>
+              <span class="tag">项目复盘</span>
+            </div>
+          </article>
+
+          <article class="glass-card education-card reveal delay-2">
+            <h3>教育背景</h3>
+            <div class="timeline compact">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">2025.09 — 至今</span>
+                  <h4>大连海洋大学｜数据科学与大数据技术（本科）</h4>
+                  <p>正在学习数据科学导论、Python程序设计、高等数学、线性代数、概率论与数理统计等课程，持续补充数据库、数据结构与机器学习基础。</p>
+                </div>
+              </div>
+            </div>
+            <div class="goal-box">
+              <h4>近期目标</h4>
+              <p>争取数据分析或数据开发相关实习机会，完成1—2个可公开演示的数据分析项目，提升SQL取数、Python建模、可视化报告和业务表达能力。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 技能 ===== -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">SKILLS</span>
+          <h2 class="section-title">专业技能</h2>
+          <p class="section-desc">技能熟练度为课程学习与竞赛使用后的自我评估，将随项目实践持续更新。</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="glass-card skill-card reveal">
+            <div class="skill-head">
+              <div class="skill-icon blue">Py</div>
+              <div><h3>数据分析与编程</h3><p>数据处理、统计计算与结果可视化</p></div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label"><span>Python 基础编程</span><span>75%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-level="75"></div></div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label"><span>Excel 数据整理与图表</span><span>80%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-level="80"></div></div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label"><span>SQL 查询与聚合分析</span><span>65%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-level="65"></div></div>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal delay-1">
+            <div class="skill-head">
+              <div class="skill-icon cyan">M</div>
+              <div><h3>建模与算法基础</h3><p>数学建模、预测模型与论文表达</p></div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label"><span>数学建模流程</span><span>78%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-level="78"></div></div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label"><span>统计分析与假设检验</span><span>70%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-level="70"></div></div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label"><span>预测类模型理解</span><span>68%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-level="68"></div></div>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal delay-2">
+            <div class="skill-head">
+              <div class="skill-icon green">Web</div>
+              <div><h3>前端与展示能力</h3><p>网页结构、样式布局与基础交互</p></div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label"><span>HTML5 语义化结构</span><span>82%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-level="82"></div></div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label"><span>CSS3 响应式与动画</span><span>76%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-level="76"></div></div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label"><span>JavaScript DOM 交互</span><span>70%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-level="70"></div></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="tool-cloud reveal">
+          <span>Python</span><span>Pandas 基础</span><span>NumPy 基础</span><span>Matplotlib</span>
+          <span>SQL</span><span>Excel</span><span>PPT</span><span>Word</span><span>HTML5</span>
+          <span>CSS3</span><span>JavaScript</span><span>数据可视化</span><span>文献检索</span><span>答辩展示</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 项目 ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">PROJECTS</span>
+          <h2 class="section-title">重点项目经历</h2>
+          <p class="section-desc">围绕数据分析、智能预测、学情平台和创新创业，记录问题、方法、分工与成果。</p>
+        </div>
+
+        <div class="project-list">
+          <article class="project-card reveal">
+            <div class="project-cover">
+              <img src="assets/images/award-bigdata.jpg" alt="贝学智伴项目获奖证书" loading="lazy">
+              <span class="project-badge">省级二等奖</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>2026.11</span>
+                <span>数智应用创新赛</span>
+              </div>
+              <h3>贝学智伴——水产养殖数智化学伴与学情分析平台</h3>
+              <p class="project-desc">
+                面向水产养殖课程学习中的学习资源分散、学情反馈滞后等问题，参与设计集学习陪伴、
+                练习测评、学情统计和教师分析于一体的平台方案，用可视化方式呈现学习进度、
+                知识点掌握情况和预警信息。
+              </p>
+              <div class="project-columns">
+                <div>
+                  <h4>主要工作</h4>
+                  <ul>
+                    <li>参与学情分析指标梳理，整理学习时长、练习正确率、知识点薄弱项等字段。</li>
+                    <li>协助设计数据看板原型和页面信息结构，完成部分前端展示模块。</li>
+                    <li>参与竞赛计划书、答辩 PPT 和演示案例打磨。</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>项目收获</h4>
+                  <ul>
+                    <li>理解从业务问题到数据指标、再到页面展示的转化过程。</li>
+                    <li>提升团队分工、需求表达和项目演示能力。</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="tag-row">
+                <span class="tag">学情分析</span><span class="tag">数据可视化</span><span class="tag">产品原型</span><span class="tag">前端展示</span>
+              </div>
+              <p class="project-award">获奖：2026年辽宁省大学生大数据应用与分析大赛二等奖</p>
+            </div>
+          </article>
+
+          <article class="project-card reverse reveal">
+            <div class="project-cover">
+              <img src="assets/images/award-statistical-modeling.jpg" alt="天然气负荷预测项目获奖证书" loading="lazy">
+              <span class="project-badge">辽宁赛区二等奖</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>2026.07</span>
+                <span>统计建模大赛</span>
+              </div>
+              <h3>短期天然气负荷预测——基于自适应差分进化遗传算法和小波神经网络</h3>
+              <p class="project-desc">
+                针对短期天然气负荷受季节、温度、历史用量等因素影响而产生的非线性波动，
+                团队尝试将智能优化算法与神经网络结合，对负荷序列进行预测和误差比较。
+              </p>
+              <div class="project-columns">
+                <div>
+                  <h4>主要工作</h4>
+                  <ul>
+                    <li>参与历史数据清洗、异常值处理和特征整理。</li>
+                    <li>协助整理自适应差分进化遗传算法与小波神经网络的模型思路。</li>
+                    <li>参与预测结果图表制作、模型误差对比和论文部分内容撰写。</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>项目收获</h4>
+                  <ul>
+                    <li>认识数据质量、参数选择和模型评价指标对预测结果的影响。</li>
+                    <li>锻炼复杂算法资料检索、论文写作和团队协作能力。</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="tag-row">
+                <span class="tag">时间序列</span><span class="tag">智能优化</span><span class="tag">神经网络</span><span class="tag">误差分析</span>
+              </div>
+              <p class="project-award">获奖：第十二届全国大学生统计建模大赛辽宁赛区本科生组二等奖</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-cover">
+              <img src="assets/images/award-lanhai.jpg" alt="智养辽参创新创业项目获奖证书" loading="lazy">
+              <span class="project-badge">校级银奖</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>2026.05</span>
+                <span>创新创业竞赛</span>
+              </div>
+              <h3>智养辽参——智慧生态产销一体项目</h3>
+              <p class="project-desc">
+                围绕辽宁海参养殖与产销协同场景，参与市场调研、用户需求分析、商业模式梳理和展示材料制作，
+                尝试用数字化手段连接养殖管理、品质追溯与销售渠道。
+              </p>
+              <div class="project-columns">
+                <div>
+                  <h4>主要工作</h4>
+                  <ul>
+                    <li>收集水产养殖、乡村振兴和农产品电商相关资料。</li>
+                    <li>协助梳理项目痛点、产品服务、盈利模式和推广路径。</li>
+                    <li>参与路演 PPT 制作与答辩问题准备。</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>项目收获</h4>
+                  <ul>
+                    <li>了解创新创业项目从问题发现到商业方案表达的基本框架。</li>
+                    <li>提升跨专业沟通和材料整合能力。</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="tag-row">
+                <span class="tag">乡村振兴</span><span class="tag">智慧农业</span><span class="tag">商业模式</span><span class="tag">路演展示</span>
+              </div>
+              <p class="project-award">获奖：大连海洋大学第一届“蓝海科创杯”竞赛校级二等奖（银奖）</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 获奖证书 ===== -->
+    <section class="section section-alt" id="awards">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">HONORS</span>
+          <h2 class="section-title">竞赛获奖</h2>
+          <p class="section-desc">点击证书卡片可查看大图，支持按竞赛类别筛选。</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="获奖类别筛选">
+          <button class="filter-btn active" type="button" data-filter="all">全部</button>
+          <button class="filter-btn" type="button" data-filter="data">数据与统计</button>
+          <button class="filter-btn" type="button" data-filter="model">数学建模</button>
+          <button class="filter-btn" type="button" data-filter="innovation">创新创业</button>
+        </div>
+
+        <div class="award-grid">
+          <button class="award-card reveal" type="button" data-category="data" data-title="辽宁省大学生大数据应用与分析大赛二等奖" data-meta="2026.11｜数智应用创新赛" data-image="assets/images/award-bigdata.jpg">
+            <div class="award-thumb"><img src="assets/images/award-bigdata.jpg" alt="大数据应用与分析大赛二等奖证书" loading="lazy"></div>
+            <div class="award-info">
+              <span class="award-level second">省级二等奖</span>
+              <h3>辽宁省大学生大数据应用与分析大赛</h3>
+              <p>贝学智伴——水产养殖数智化学伴与学情分析平台</p>
+              <time>2026年11月</time>
+            </div>
+          </button>
+
+          <button class="award-card reveal delay-1" type="button" data-category="data" data-title="全国大学生统计建模大赛辽宁赛区二等奖" data-meta="2026.07｜本科生组" data-image="assets/images/award-statistical-modeling.jpg">
+            <div class="award-thumb"><img src="assets/images/award-statistical-modeling.jpg" alt="统计建模大赛辽宁赛区二等奖证书" loading="lazy"></div>
+            <div class="award-info">
+              <span class="award-level second">省级二等奖</span>
+              <h3>全国大学生统计建模大赛辽宁赛区</h3>
+              <p>短期天然气负荷预测——自适应差分进化遗传算法和小波神经网络</p>
+              <time>2026年7月</time>
+            </div>
+          </button>
+
+          <button class="award-card reveal" type="button" data-category="model" data-title="辽宁省大学生数学建模竞赛三等奖" data-meta="2026.07｜参赛队员：黄科、张默、翟锦东" data-image="assets/images/award-liaoning-math.jpg">
+            <div class="award-thumb"><img src="assets/images/award-liaoning-math.jpg" alt="辽宁省大学生数学建模竞赛三等奖证书" loading="lazy"></div>
+            <div class="award-info">
+              <span class="award-level third">省级三等奖</span>
+              <h3>辽宁省大学生数学建模竞赛</h3>
+              <p>参赛队员：黄科、张默、翟锦东；指导教师：付巍巍</p>
+              <time>2026年7月</time>
+            </div>
+          </button>
+
+          <button class="award-card reveal delay-1" type="button" data-category="model" data-title="东北三省数学建模联赛三等奖" data-meta="2026.06｜本科组" data-image="assets/images/award-dongbei-modeling.jpg">
+            <div class="award-thumb"><img src="assets/images/award-dongbei-modeling.jpg" alt="东北三省数学建模联赛三等奖证书" loading="lazy"></div>
+            <div class="award-info">
+              <span class="award-level third">区域三等奖</span>
+              <h3>2026年东北三省数学建模联赛</h3>
+              <p>参赛队员：黄科、翟锦东、黄炳杰；指导教师：张立峰</p>
+              <time>2026年6月</time>
+            </div>
+          </button>
+
+          <button class="award-card reveal delay-2" type="button" data-category="innovation" data-title="第一届“蓝海科创杯”校级二等奖（银奖）" data-meta="2026.05｜乡村振兴和农业农村现代化赛道" data-image="assets/images/award-lanhai.jpg">
+            <div class="award-thumb"><img src="assets/images/award-lanhai.jpg" alt="蓝海科创杯校级二等奖证书" loading="lazy"></div>
+            <div class="award-info">
+              <span class="award-level school">校级银奖</span>
+              <h3>第一届“蓝海科创杯”竞赛</h3>
+              <p>《智养辽参——智慧生态产销销一体项目》</p>
+              <time>2026年5月</time>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 实践经历 ===== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">EXPERIENCE</span>
+          <h2 class="section-title">实践与校园经历</h2>
+          <p class="section-desc">把学生工作、实习演练和竞赛协作转化为可说明的能力证据。</p>
+        </div>
+
+        <div class="experience-grid">
+          <article class="glass-card reveal">
+            <div class="section-mini-head">
+              <h3>实习与实训</h3>
+              <span class="demo-note">课程演示内容</span>
+            </div>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot cyan"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">2026.07 — 2026.08</span>
+                  <h4>大连数澜数据科技有限公司｜数据分析助理（课程演示）</h4>
+                  <p class="timeline-sub">实习单位与具体业务数据为课程作业虚构，用于展示数据分析岗位经历结构。</p>
+                  <ul>
+                    <li>使用 Excel 和 SQL 完成销售订单、用户活跃等基础数据查询与汇总。</li>
+                    <li>协助整理日报、周报指标，使用透视表和图表呈现订单量、转化率变化。</li>
+                    <li>参与一次用户留存分析练习，按周统计新增用户、活跃用户和复购情况。</li>
+                    <li>根据分析结果整理可视化看板原型和简短结论，形成实习总结报告。</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card reveal delay-1">
+            <div class="section-mini-head">
+              <h3>校园工作</h3>
+              <span class="real-note">真实经历</span>
+            </div>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot gold"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">2025.10 — 至今</span>
+                  <h4>院级科研部副部长</h4>
+                  <ul>
+                    <li>协助组织学术讲座、科研竞赛宣讲和项目经验分享活动。</li>
+                    <li>负责活动通知、报名信息整理、现场协调和活动材料归档。</li>
+                    <li>对接班级同学与指导教师，跟进竞赛报名、作品提交和答疑安排。</li>
+                    <li>参与部门活动策划与宣传文案撰写，提升组织协调和沟通表达能力。</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="cert-strip reveal">
+          <div><strong>团队协作</strong><span>多次与不同专业同学组队完成竞赛</span></div>
+          <div><strong>文档能力</strong><span>论文排版、材料整理、会议记录</span></div>
+          <div><strong>展示表达</strong><span>项目答辩、路演 PPT、成果汇报</span></div>
+          <div><strong>持续学习</strong><span>复盘代码与模型，整理学习笔记</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 联系 ===== -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">CONTACT</span>
+          <h2 class="section-title">联系我</h2>
+          <p class="section-desc">欢迎交流数据分析、数学建模、竞赛组队和实习机会。</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <a class="contact-item" href="mailto:huangke2025@example.com">
+              <span class="contact-icon">@</span>
+              <div><span>邮箱（演示占位）</span><strong>huangke2025@example.com</strong></div>
+            </a>
+            <div class="contact-item">
+              <span class="contact-icon">Tel</span>
+              <div><span>电话（建议提交前替换）</span><strong>138-0000-2025</strong></div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">Loc</span>
+              <div><span>所在城市</span><strong>辽宁省大连市</strong></div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">Edu</span>
+              <div><span>学校与专业</span><strong>大连海洋大学 · 数据科学与大数据技术</strong></div>
+            </div>
+            <button class="btn btn-primary copy-btn" id="copyEmail" type="button" data-email="huangke2025@example.com">复制邮箱地址</button>
+          </div>
+
+          <form class="contact-form glass-card reveal delay-1" id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="userName">姓名</label>
+              <input id="userName" name="userName" type="text" placeholder="请输入您的姓名" autocomplete="name">
+              <small class="error-msg" data-error-for="userName"></small>
+            </div>
+            <div class="form-row">
+              <label for="userEmail">邮箱</label>
+              <input id="userEmail" name="userEmail" type="email" placeholder="example@mail.com" autocomplete="email">
+              <small class="error-msg" data-error-for="userEmail"></small>
+            </div>
+            <div class="form-row">
+              <label for="messageSubject">主题</label>
+              <input id="messageSubject" name="messageSubject" type="text" placeholder="例如：实习交流 / 竞赛组队">
+              <small class="error-msg" data-error-for="messageSubject"></small>
+            </div>
+            <div class="form-row">
+              <label for="userMessage">留言内容</label>
+              <textarea id="userMessage" name="userMessage" rows="5" placeholder="请输入留言内容，至少10个字符"></textarea>
+              <small class="error-msg" data-error-for="userMessage"></small>
+            </div>
+            <button class="btn btn-primary form-submit" type="submit">提交留言</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            <p class="form-tip">说明：本表单为前端交互演示，不会真实发送邮件或保存数据。</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand footer-brand" href="#home"><span class="brand-mark">HK</span><span class="brand-text">黄科</span></a>
+        <p>数据科学与大数据技术专业本科生个人简历网站。</p>
+      </div>
+      <div class="footer-links">
+        <a href="#projects">项目</a>
+        <a href="#awards">获奖</a>
+        <a href="#experience">经历</a>
+        <a href="#contact">联系</a>
+      </div>
+      <p class="copyright">© <span id="year"></span> 黄科. 课程作业演示页面，部分实践信息为虚构内容。</p>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" type="button" aria-label="返回顶部">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"></path></svg>
+  </button>
+
+  <div class="modal" id="awardModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-mask" data-close-modal></div>
+    <div class="modal-dialog" role="document">
+      <button class="modal-close" type="button" data-close-modal aria-label="关闭证书预览">×</button>
+      <div class="modal-image-wrap">
+        <img id="modalImage" src="" alt="">
+      </div>
+      <div class="modal-caption">
+        <h3 id="modalTitle"></h3>
+        <p id="modalMeta"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
